@@ -1,178 +1,178 @@
 {
   "demo": false,
-  "generatedAt": "2026-12-18T01:55:13.884Z",
+  "generatedAt": "2026-12-18T19:22:05.960Z",
   "login": "nourivex",
   "playtime": "1y 0m",
   "totals": {
-    "contributionsAllTime": 3117,
-    "contributionsYear": 2967,
-    "commitsYear": 662,
+    "contributionsAllTime": 3138,
+    "contributionsYear": 2988,
+    "commitsYear": 683,
     "prsYear": 8,
     "issuesYear": 1,
     "reviewsYear": 6,
     "repos": 90,
-    "stars": 76
+    "stars": 77
   },
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 0.32684427357681123
+      "pct": 0.32109170718633356
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 0.18130989860592678
+      "pct": 0.1781187849371225
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "pct": 0.08964769985118254
+      "pct": 0.08806987093741896
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 0.07871529110034295
+      "pct": 0.07732987616544097
     },
     {
       "name": "Blade",
       "color": "#f7523f",
-      "pct": 0.06765041193724426
+      "pct": 0.06645974250389804
     },
     {
       "name": "Vue",
       "color": "#41b883",
-      "pct": 0.05902535148279621
+      "pct": 0.05798648594169237
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 0.054296394924452054
+      "pct": 0.05334076056944751
     },
     {
       "name": "C",
       "color": "#555555",
-      "pct": 0.04383754248751314
+      "pct": 0.04306598736496166
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "pct": 0.03251979221456819
-    },
-    {
-      "name": "Shell",
-      "color": "#89e051",
-      "pct": 0.01632316682209071
-    },
-    {
-      "name": "Kotlin",
-      "color": "#A97BFF",
-      "pct": 0.011695341767734646
-    },
-    {
-      "name": "Dart",
-      "color": "#00B4AB",
-      "pct": 0.009426447158789167
-    },
-    {
-      "name": "Svelte",
-      "color": "#ff3e00",
-      "pct": 0.007850692971021674
-    },
-    {
-      "name": "Lua",
-      "color": "#000080",
-      "pct": 0.00638051702422667
-    },
-    {
-      "name": "CMake",
-      "color": "#DA3434",
-      "pct": 0.0029077424890377344
-    },
-    {
-      "name": "Batchfile",
-      "color": "#C1F12E",
-      "pct": 0.002070485439689118
-    },
-    {
-      "name": "PowerShell",
-      "color": "#012456",
-      "pct": 0.002064598806919292
-    },
-    {
-      "name": "M4",
-      "color": null,
-      "pct": 0.0014087686265342302
-    },
-    {
-      "name": "C++",
-      "color": "#f34b7d",
-      "pct": 0.001092542102129267
-    },
-    {
-      "name": "GDScript",
-      "color": "#355570",
-      "pct": 0.0009705744591285582
-    },
-    {
-      "name": "Java",
-      "color": "#b07219",
-      "pct": 0.0009388544019731654
-    },
-    {
-      "name": "GDB",
-      "color": null,
-      "pct": 0.0006984341556832263
-    },
-    {
-      "name": "Makefile",
-      "color": "#427819",
-      "pct": 0.0005520306342063337
-    },
-    {
-      "name": "DTrace",
-      "color": null,
-      "pct": 0.0005259431105645154
-    },
-    {
-      "name": "PLpgSQL",
-      "color": "#336790",
-      "pct": 0.00042578565372539156
-    },
-    {
-      "name": "Smarty",
-      "color": "#f0c040",
-      "pct": 0.0003100857923788857
+      "pct": 0.03194743320802473
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "pct": 0.0002129351767387377
+      "pct": 0.017760754878783404
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "pct": 0.01603587373349128
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "pct": 0.011489499917602279
+    },
+    {
+      "name": "Dart",
+      "color": "#00B4AB",
+      "pct": 0.00926053859776761
+    },
+    {
+      "name": "Svelte",
+      "color": "#ff3e00",
+      "pct": 0.007712518200410478
+    },
+    {
+      "name": "Lua",
+      "color": "#000080",
+      "pct": 0.006268217832364552
+    },
+    {
+      "name": "CMake",
+      "color": "#DA3434",
+      "pct": 0.0028565652677526522
+    },
+    {
+      "name": "Batchfile",
+      "color": "#C1F12E",
+      "pct": 0.002034044217017582
+    },
+    {
+      "name": "PowerShell",
+      "color": "#012456",
+      "pct": 0.0020282611909147913
+    },
+    {
+      "name": "M4",
+      "color": null,
+      "pct": 0.001383973836757821
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "pct": 0.0010733130028762442
+    },
+    {
+      "name": "GDScript",
+      "color": "#355570",
+      "pct": 0.0009534920303867651
+    },
+    {
+      "name": "Java",
+      "color": "#b07219",
+      "pct": 0.0009223302566386332
+    },
+    {
+      "name": "GDB",
+      "color": null,
+      "pct": 0.0006861414855196147
+    },
+    {
+      "name": "Makefile",
+      "color": "#427819",
+      "pct": 0.000542314714027903
+    },
+    {
+      "name": "DTrace",
+      "color": null,
+      "pct": 0.0005166863393565422
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "pct": 0.0004182916866004248
+    },
+    {
+      "name": "Smarty",
+      "color": "#f0c040",
+      "pct": 0.0003046281807527661
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "pct": 0.00016004018156238857
+      "pct": 0.00020598390097062894
     },
     {
       "name": "Swift",
       "color": "#F05138",
-      "pct": 0.00010189380175684225
+      "pct": 0.00010010043743391905
     },
     {
       "name": "Procfile",
       "color": "#3B2F63",
-      "pct": 0.000034853947982494255
+      "pct": 0.000034240507069042134
     },
     {
       "name": "Objective-C",
       "color": "#438eff",
-      "pct": 0.0000016092952895926873
+      "pct": 0.0000015809711647917388
     }
   ],
   "streak": {
-    "current": 58,
-    "longest": 58
+    "current": 59,
+    "longest": 59
   },
   "weeks": [
     {
@@ -385,9 +385,9 @@
     },
     {
       "start": "2026-12-13",
-      "count": 17
+      "count": 38
     }
   ],
-  "xp": 34970,
+  "xp": 35230,
   "level": 19
 }
